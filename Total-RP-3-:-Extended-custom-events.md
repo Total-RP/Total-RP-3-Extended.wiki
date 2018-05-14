@@ -2,17 +2,35 @@
 
 In addition to World of Warcraft game events, **Total RP 3 : Extended** offers a couple of custom events to use for campaigns. This article explains how to use them.
 
+*Note : This article is written for Total RP 3 : Extended version 1.1 or later*
+
 ## TRP3_KILL
 
-Triggers on kill.
+This event triggers every time you, or a member of your party (if you're in one), get a kill. It cannot detect kills made by raid members who aren't in your party. Its arguments depend on the type of entity killed, but the first five stay the same : 
+- 1 : Unit Type ("Player", "Creature", "Pet", "Vehicle"...)
+- 2 : The GUID of the player who dealt the killing blow
+- 3 : The name of the player who dealt the killing blow
+- 4 : The GUID of the killed entity
+- 5 : The name of the killed entity
 
-### Creature
+### Non-Player
 
-Specific arguments
+If the killed entity wasn't a player, there is only one additional argument.
+- 6 : The NPC ID of the killed entity
+
+When it is relevant, it is better to use it to identify killed creatures, as it is language-independant.
+However, depending on the type, this info might not be useful. For instance, vignettes (for rare creatures) usually return 0 as the NPC ID. 
 
 ### Player
 
-Other specific arguments
+If the killed entity was a player, you have access to more info about it through additional arguments : 
+- 6 : Player class ID (Fully capitalized English name, without spaces : WARRIOR, DEATHKNIGHT...)
+- 7 : Player class name
+- 8 : Player race ID (You can see the player race IDs [here](http://wowwiki.wikia.com/wiki/API_UnitRace), under raceEn)
+- 9 : Player race name
+- 10 : Gender (2 is male, 3 is female)
+
+As with NPC IDs, it's better to use class and race IDs instead of names if you care about players using clients in a different language than yours.
 
 ## TRP3_SIGNAL
 
