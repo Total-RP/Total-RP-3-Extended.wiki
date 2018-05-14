@@ -34,4 +34,11 @@ As with NPC IDs, it's better to use class and race IDs instead of names if you c
 
 ## TRP3_SIGNAL
 
-Triggers on signal.
+This event is triggered when someone uses the "Send signal" effect in workflows with you as a target (works with self-targeting). Signals are especially useful to control the flow of someone else playing your campaign.
+
+It has 3 arguments : 
+- 1 : Signal ID
+- 2 : Signal value
+- 3 : The name of the player who sent the signal
+
+The ID and value of the signal are defined in the "Send signal" effect.
