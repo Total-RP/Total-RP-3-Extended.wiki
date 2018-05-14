@@ -1,10 +1,8 @@
-# Total RP 3 : Extended custom events
-
 In addition to World of Warcraft game events, **Total RP 3 : Extended** offers a couple of custom events to use for campaigns. This article explains how to use them.
 
 *Note : This article is written for Total RP 3 : Extended version 1.1 or later*
 
-## TRP3_KILL
+# TRP3_KILL
 
 This event triggers every time you, or a member of your party (if you're in one), get a kill. It cannot detect kills made by raid members who aren't in your party. Its arguments depend on the type of entity killed, but the first five stay the same : 
 - 1 : Unit Type ("Player", "Creature", "Pet", "Vehicle"...)
@@ -13,7 +11,7 @@ This event triggers every time you, or a member of your party (if you're in one)
 - 4 : The GUID of the killed entity
 - 5 : The name of the killed entity
 
-### Non-Player
+## Non-Player
 
 If the killed entity wasn't a player, there is only one additional argument.
 - 6 : The NPC ID of the killed entity
@@ -21,7 +19,7 @@ If the killed entity wasn't a player, there is only one additional argument.
 When it is relevant, it is better to use it to identify killed creatures, as it is language-independant.
 However, depending on the type, this info might not be useful. For instance, vignettes (for rare creatures) usually return 0 as the NPC ID. 
 
-### Player
+## Player
 
 If the killed entity was a player, you have access to more info about it through additional arguments : 
 - 6 : Player class ID (Fully capitalized English name, without spaces : WARRIOR, DEATHKNIGHT...)
@@ -32,7 +30,7 @@ If the killed entity was a player, you have access to more info about it through
 
 As with NPC IDs, it's better to use class and race IDs instead of names if you care about players using clients in a different language than yours.
 
-## TRP3_SIGNAL
+# TRP3_SIGNAL
 
 This event is triggered when someone uses the "Send signal" effect in workflows with you as a target (works with self-targeting). Signals are especially useful to control the flow of someone else playing your campaign.
 
