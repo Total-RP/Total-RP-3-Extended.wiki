@@ -1,6 +1,8 @@
 ## Basic guides
 
 - [How to share your creations with other players and how to import creations from other players](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Sharing-Total-RP-3-:-Extended-creations)
+- [An overview of workflows elements for creations](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Workflows-overview)
+- [Help about conditions in creations](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Conditions)
 
 ## Advanced guides
 
