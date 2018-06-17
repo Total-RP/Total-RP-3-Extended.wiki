@@ -49,7 +49,11 @@ If the tag is a known object ID, it will create a link (like a game item link). 
 
 You can add a default value that will be used in case the variable can't be resolved: **${the_tag::default_value}**
 
-### 6. The tag
+### 6. Decimals count
+
+Numeric variables have a default maximum of 2 decimal numbers. You can set a maximum number of X decimals by using the `#` character : **${the_tag::X}**
+
+### 7. The tag
 
 if none of the solutions above can resolve the tag, the tag will be shown plainly. Example: **${unresolved_tag}** will show *unresolved_tag*.
 
