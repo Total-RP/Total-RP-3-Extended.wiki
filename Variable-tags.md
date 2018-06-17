@@ -51,7 +51,7 @@ You can add a default value that will be used in case the variable can't be reso
 
 ### 6. Decimals count
 
-Numeric variables have a default maximum of 2 decimal numbers. You can set a maximum number of X decimals by using the `#` character : **${the_tag::X}**
+Numeric variables have a default maximum of 2 decimal numbers. You can set a maximum number of X decimals by using the `#` character : **${the_tag#X}**
 
 ### 7. The tag
 
