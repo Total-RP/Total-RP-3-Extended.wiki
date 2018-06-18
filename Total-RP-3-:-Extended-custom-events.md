@@ -40,3 +40,19 @@ It has 3 arguments :
 - 3 : The name of the player who sent the signal
 
 The ID and value of the signal are defined in the "Send signal" effect.
+
+# TRP3_ROLL
+
+This event is triggered when the player rolls dice (using a "Roll dice" effect, or the `/trp3 roll` command line...).
+
+It has 2 arguments : 
+- 1 : The list of dice rolled separated by spaces (ex : "2d6 1d20")
+- 2 : The the dice roll result
+
+# TRP3_ITEM_USED
+
+This event is triggered when the player uses an Extended item from his inventory.
+
+It has 2 arguments : 
+- 1 : The used item ID
+- 2 : The error message (if there was one)
