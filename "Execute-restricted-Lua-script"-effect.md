@@ -9,11 +9,26 @@ Please make an issue ticket if something you're looking for cannot be done easil
 
 # Effects
 
-- Where to find the keys / arguments
+To use an effect, you need to use the function `effect("effect_key", args, [effect_arg1, effect_arg2, ...])`. `args` is required as is, as it contains the script scope. To find the effect key and potential effect arguments, you need to look into the addon code.
+
+Effects are separated in multiple files depending on what they're affecting.
+- Basic effects are in `script/script_effects.lua`
+- Inventory effects are in `inventory/inventory_effects.lua`
+- Quest effects are in `quest/quest_effects.lua`
+- Cutscene effects are in `dialogues/dialogues.lua`
+- Document effects are in `document/document.lua`
+
+In those files, you will either find an `EFFECTS` table, or need to look for the `registerEffects` calls. Either of these have the effect key as a table key, and arguments in `args` or `cArgs`.
+
+For instance, to send a signal of ID `"myID"` and value `"myVal"`, you need to write `effect("signal_send", args, "myID", "myVal")`.
 
 # Operands
 
-- Where to find the keys / arguments
+To use an operand, you need to use the function `op("operand_key", args, [operand_arg1, operand_arg2, ...])`. `args` is required as is, as it contains the script scope. To find the operand key and potential operand arguments, you need to look into the addon code.
+
+Operands are all regrouped into `script/script_operands.lua`. This file contains an `OPERANDS` table, in which the table keys are the operand keys, and the arguments are in `args`.
+
+For instance, to get the player's health, you need to write `op("unit_health", args, "player")`.
 
 # Variables
 
