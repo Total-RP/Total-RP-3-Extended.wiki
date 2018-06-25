@@ -32,7 +32,7 @@ For instance, to get the player's health, you need to write `op("unit_health", a
 
 # Variables
 
-You can manipulate Extended variables in restricted Lua scripts. Two functions are at your disposal for this purpose : `getVar(args, source, varName)` to get a variable value, and `setVar(args, source, varName, varValue)` to set a variable value.
+You can manipulate Extended variables in restricted Lua scripts. Two functions are at your disposal for this purpose : `getVar(args, source, varName)` to get a variable value (as a string), and `setVar(args, source, varName, varValue)` to set a variable value.
 
 - `args` is required as is, as it contains the script scope.
 - Source can be either `"w"` for a workflow source, `"o"` for an object source, or `"c"` for an active campaign source. 
