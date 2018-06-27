@@ -1,6 +1,6 @@
 - Basic guides
   - [Frequently asked questions](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Frequently-asked-questions)
-  - [Sharing and Importing](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Sharing-Total-RP-3-:-Extended-creations)
+  - [Sharing and importing](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Sharing-Total-RP-3-:-Extended-creations)
   - [Workflows overview](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Workflows-overview)
   - [Conditions overview](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Conditions)
 - Advanced guides
