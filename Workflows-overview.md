@@ -42,6 +42,8 @@ Condition elements are **a way to stop the execution** of your workflow. As the 
 
 ![An example condition](https://media.forgecdn.net/attachments/204/505/tuto4.png)
 
+You can find more information on conditions in [this article](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Conditions).
+
 ## Delays
 
 Delay elements can hold the execution of a workflow for a number of seconds.
