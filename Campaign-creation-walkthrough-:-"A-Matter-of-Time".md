@@ -8,7 +8,7 @@ You can download the campaign on wago.io [here](https://wago.io/S1ottUWDf). _Cli
 
 ## Table of contents
 
-- Part 1 : Planning ahead and filling out basic details
+- [Part 1 : Planning ahead and filling out basic details](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Campaign-creation---Part-1-:-Planning-ahead-and-filling-out-basic-details)
 - Part 2 : Starting the first quest (Inner items and documents)
 - Part 3 : Making the first quest (Game events and cutscenes)
 - Part 4 : Making the second quest (Multiple endings)
