@@ -16,6 +16,23 @@ Any item put into this interface will have its data sent to the other player's d
 
 **If you wish to trade a campaign** instead of an item, you can create an inner item in that campaign (or use an existing one) and trade that item. As stated in the note above, the entire campaign will be sent alongside this inner item.
 
+## Chat links
+
+As you would share links to items, quests, spells... You can create Extended creations chat links. Those links can be viewed by anyone using Total RP 3, but can only be imported by players using Extended, and only if you authorize other players to import from the link you create.
+
+To create a link, open your chat edit box (usually pressing Enter), then Shift-Click on an Extended creation in : 
+- Your database (for items and campaigns)
+- Your inventory or one of your containers (for items)
+- Your quest log (for campaigns)
+
+This will prompt you to choose between making the link importable, or viewable-only. Whichever you choose, Total RP 3 non-Extended users will only have the viewable-only version, as they obviously can't import it.
+
+![The prompt to select the chat link mode](https://i.imgur.com/rPSTzfA.png)
+
+The link will then show in your edit box as [TRP3:...] and, upon validating the text, be formatted into a clickable link containing basic information and allowing (if allowed) to import the creation.
+
+![The chat link while editing the message, formatted properly, and the tooltip upon clicking the link](https://i.imgur.com/qlYZMEZ.png)
+
 # Out of game
 
 ## Quick Export
