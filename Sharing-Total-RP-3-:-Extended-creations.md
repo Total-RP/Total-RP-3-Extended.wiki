@@ -29,7 +29,7 @@ This will prompt you to choose between making the link importable, or viewable-o
 
 ![The prompt to select the chat link mode](https://i.imgur.com/rPSTzfA.png)
 
-The link will then show in your edit box as [TRP3:...] and, upon validating the text, be formatted into a clickable link containing basic information and allowing (if allowed) to import the creation.
+The link will then show in your edit box as [TRP3:...] and, upon validating the text, be formatted into a clickable link containing basic information and allowing to import the creation if you selected the option.
 
 ![The chat link while editing the message, formatted properly, and the tooltip upon clicking the link](https://i.imgur.com/qlYZMEZ.png)
 
