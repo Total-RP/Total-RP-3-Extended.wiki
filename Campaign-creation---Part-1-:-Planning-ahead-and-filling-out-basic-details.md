@@ -18,6 +18,32 @@
 
 ## Example
 
+In "A Matter of Time", the player will receive a letter asking him to go to Gadgetzan to meet with Auctionmaster Beardo, who sends him to unearth a bronze dragonflight relic. He will have 3 choices : bring the relic to the goblin, the dragons, or try to use the artifact himself.
+
+- **Quests** - We will make two quests : one started by the letter to go to Gadgetzan and discuss with Beardo, and the second one to get the relic and choose what to do with it.
+
+  - **First quest steps** - There are 3 steps to the quest : go to Gadgetzan, discuss with Beardo, and the final step (to mark the quest as completed).
+
+  - **Second quest steps** - There are 5 steps to the quest : go dig the relic, choose what to do with it, and 3 final steps corresponding to the 3 endings (goblin, dragons, and self-use). Having multiple final steps will allow to customize the text shown in the quest log depending on your choice.
+
+- **Items** - We will make 6 items : 
+
+  - The *starting letter*, which will show a document and start the first quest
+
+  - A *shovel*, which will play a cutscene about digging the relic if used at the relic spot
+
+  - The *Chronosphere* relic, which will show the self-use cutscene if you use it.
+
+  - The 3 rewards : A *bag of gold* if brought to the goblin, a *wearable ring* if brought to the dragons, and *temporal dust* if used for yourself.
+
+- **Cutscenes** - In addition to the cutscenes in the shovel and the Chronosphere, we need 3 additional cutscenes : 
+
+  - The cutscene to *discuss the task with Beardo* in the second step of the first quest
+
+  - Two cutscenes to *decide on who to give the Chronosphere* to in the second step of the second quest : one for the goblin, one for the dragons.
+
+**[TODO : Structured image summarizing what is required where]**
+
 # Fill out basic details
 
 - Campaign info + custom NPCs
