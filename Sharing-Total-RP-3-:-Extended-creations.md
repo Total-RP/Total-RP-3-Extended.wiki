@@ -65,7 +65,7 @@ Once you've uploaded the string, other players just have to go on the newly-crea
 
 ### Importing a creation
 
-To import a quick export of a creation, open the Extended objects database and click on the "Quick object import" button. Paste the string of characters you've copied earlier in the textbox that appears (as for export, it might free the game for a few seconds depending on the size of the creation) and press Import.
+To import a quick export of a creation, open the Extended objects database and click on the "Quick object import" button. Paste the string of characters you've copied earlier in the textbox that appears (as for export, it might freeze the game for a few seconds depending on the size of the creation) and press Import.
 
 If the creation contains effects that are deemed unsecure, you will be warned about them and be given the option to allow them. Once this is done, the creation will be added to the Players and Full databases.
 
