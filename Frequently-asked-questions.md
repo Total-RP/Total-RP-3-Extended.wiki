@@ -11,4 +11,4 @@ From there you can either:
 
 A workflow doesn't run on its own, it has to be executed. It can either be executed by the player (linking the workflow to an action, running a workflow from another workflow) or by events (linking the workflow to a game event or an Extended event, like the start of a quest).
 
-You can learn more about this in the [workflow overview](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Workflows-overview#the-workflow-execution).
+You can learn more about this in the [[Workflow overview]].
