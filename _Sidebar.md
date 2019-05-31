@@ -1,9 +1,0 @@
-- Basic guides
-  - [Frequently asked questions](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Frequently-asked-questions)
-  - [Sharing and importing](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Sharing-Total-RP-3-:-Extended-creations)
-  - [Workflows overview](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Workflows-overview)
-  - [Conditions overview](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Conditions)
-- Advanced guides
-  - [Variable tags](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Variable-tags)
-  - [Total RP 3: Extended events](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Total-RP-3-:-Extended-custom-events)
-  - ["Execute restricted Lua script" documentation](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Execute-restricted-Lua-script-effect)
