@@ -1,0 +1,9 @@
+- Basic guides
+  - [[Frequently asked questions]]
+  - [[Sharing and importing|Sharing Total RP 3 : Extended creations]]
+  - [[Workflows overview]]
+  - [[Conditions overview|Conditions]]
+- Advanced guides
+  - [[Variable tags]]
+  - [[Total RP 3: Extended events|Total RP 3 : Extended custom events]]
+  - [["Execute restricted Lua script" documentation|Execute restricted Lua script effect]]
