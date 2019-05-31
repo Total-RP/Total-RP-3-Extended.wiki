@@ -6,4 +6,4 @@
 - Advanced guides
   - [Variable tags](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Variable-tags)
   - [Total RP 3: Extended events](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Total-RP-3-:-Extended-custom-events)
-  - ["Execute restricted Lua script" documentation](https://github.com/Ellypse/Total-RP-3-Extended/wiki/"Execute-restricted-Lua-script"-effect)
+  - ["Execute restricted Lua script" documentation](https://github.com/Ellypse/Total-RP-3-Extended/wiki/Execute-restricted-Lua-script-effect)
