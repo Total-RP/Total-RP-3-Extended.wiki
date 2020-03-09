@@ -24,8 +24,8 @@ The add-on will always try to resolve a tag in this order:
 - **${trp:player:last}** = Player's TRP3 last name
 - **${trp:target:full}** = Target's TRP3 first name + last name or **UnitName("target")** if does not have TRP3 
 profile or the NPC custom name if the target is a custom NPC from the active campaign or **"No target"** if no target.
-- **${trp:target:first}** = Player's TRP3 first name
-- **${trp:target:last}** = Player's TRP3 last name
+- **${trp:target:first}** = Player's TRP3 first name or **"No target"** if no target.
+- **${trp:target:last}** = Player's TRP3 last name or **"No target"** if no target.
 - **${trp:player:race}** = Player's TRP3 race.
 - **${trp:target:race}** = Target's TRP3 race or **"No target"** if no target.
 - **${trp:player:class}** = Player's TRP3 class.
