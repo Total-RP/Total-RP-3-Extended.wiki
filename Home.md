@@ -14,7 +14,11 @@
 ## Video guides
 
 - [Total RP 3 : Extended official channel on Youtube](https://www.youtube.com/channel/UCWL_sr_U795y3MAkiDj0NZA)
-- [An ongoing campaign creation tutorial series by Solanya](http://nzoth.totalrp3.info/)
+
+### Item creation
 - [How to make an item with a document, from Nikradical](https://www.youtube.com/watch?v=vBbTaLDpcgY)
 - [Make a Re-Usable Water Canteen, from Obidiah](https://youtu.be/zNGC6t9jH6E)
+
+### Campaign creation
+- [An ongoing campaign creation tutorial series by Solanya](http://nzoth.totalrp3.info/)
 - [Making a campaign with Nikradical](https://www.youtube.com/watch?v=Nn5GBfoSx-Q)
