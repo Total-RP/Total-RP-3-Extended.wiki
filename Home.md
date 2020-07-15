@@ -22,3 +22,4 @@
 - Campaign creation
   - [An ongoing campaign creation tutorial series by Solanya](http://nzoth.totalrp3.info/)
   - [Making a campaign with Nikradical](https://www.youtube.com/watch?v=Nn5GBfoSx-Q)
+  - The Duskwood Bounty Board by Obidiah, [Part 1](https://www.youtube.com/watch?v=7yNHVUPjbYY) and [Part 2](https://www.youtube.com/watch?v=F7zs_Q6Eyqw)
