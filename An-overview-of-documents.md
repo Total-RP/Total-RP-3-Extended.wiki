@@ -31,6 +31,7 @@ In this workflow we first reset documentChallenge and documentAccept to an empty
 ### Linking [workflows](https://github.com/Total-RP/Total-RP-3-Extended/wiki/Workflows-overview) to documents
 
 ![Document events](https://i.imgur.com/D77yPZm.jpg)
+
 _Possible events of a document that can be linked to workflows._
 
 There are two events that can be linked to a workflow from a document: open and close. This is done in the "Event Links" tab of the document creation. The run workflows are inside the document, but as usual you can have these contain a "run workflow" and run a workflow in the campaign instead, if desired.
