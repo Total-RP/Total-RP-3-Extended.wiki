@@ -4,6 +4,7 @@
 - [[How to share your creations with other players and how to import creations from other players|Sharing Total RP 3 : Extended creations]]
 - [[An overview of workflows elements for creations|Workflows overview]]
 - [[Help about conditions in creations|Conditions]]
+- [[An overview of documents]]
 
 ## Advanced guides
 
