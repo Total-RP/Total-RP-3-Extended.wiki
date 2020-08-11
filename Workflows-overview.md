@@ -74,6 +74,6 @@ For campaign, quest and quest step, you can also use the **Action system** (in t
 
 ![The actions tab](https://media.forgecdn.net/attachments/204/509/tuto8.png)
 
-Finally, the documents can trigger workflows **with the link text tag**. If you have a workflow named "w_doc_link" in your document and place in the document text a tag {link*w_doc_link*Click me!}, the workflow will be executed when the player click on the link in the document. It's a cool way to make interactions with your documents.
+Finally, the [documents](https://github.com/Total-RP/Total-RP-3-Extended/wiki/An-overview-of-documents) can trigger workflows **with the link text tag**. If you have a workflow named "w_doc_link" in your document and place in the document text a tag {link*w_doc_link*Click me!}, the workflow will be executed when the player click on the link in the document. It's a cool way to make interactions with your documents.
 
 ![A link tag used in a document](https://media.forgecdn.net/attachments/204/511/tuto9.png)
