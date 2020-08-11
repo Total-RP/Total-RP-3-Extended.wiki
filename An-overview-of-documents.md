@@ -10,6 +10,8 @@ A document is a type of Extended object that can be displayed via a workflow, al
 
 A document is created in the same way as a regular Total RP 3 profile. You can set the size of the document, choose from a variety of backgrounds, insert images and icons, and use the link tag to add links to websites (by specifying the URL) or call [workflows](https://github.com/Total-RP/Total-RP-3-Extended/wiki/Workflows-overview) (by using the workflow name). The workflow in question has to be contained in the document, but from this workflow you can execute the "Run Workflow" effect to call workflows elsewhere in your hierarchy. **Text tags cannot be nested, doing so will result in raw HTML being displayed instead of the document.**
 
+A document can have multiple pages, and you can add links to workflows using the *link* tag, but instead of a URL you use the workflow name.
+
 ### Dynamic documents
 
 You can use [variable tags](https://github.com/Total-RP/Total-RP-3-Extended/wiki/Variable-tags) to make a document dynamic, by setting the value of the variable in a workflow (provided the workflow is contained in the document and the variable source is set to Object, or the document is part of a campaign and the variable source is set to Active Campaign).
