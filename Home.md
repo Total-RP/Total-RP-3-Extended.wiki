@@ -14,7 +14,7 @@
 
 ## Video guides
 
-- [Total RP 3 : Extended official channel on Youtube](https://www.youtube.com/channel/UCWL_sr_U795y3MAkiDj0NZA)
+- [Total RP 3: Extended official channel on Youtube](https://www.youtube.com/channel/UCWL_sr_U795y3MAkiDj0NZA)
 
 - Item creation
   - [How to make an item with a document, from Nikradical](https://www.youtube.com/watch?v=vBbTaLDpcgY)
@@ -24,3 +24,7 @@
   - [An ongoing campaign creation tutorial series by Solanya](http://nzoth.totalrp3.info/)
   - [Making a campaign with Nikradical](https://www.youtube.com/watch?v=Nn5GBfoSx-Q)
   - The Duskwood Bounty Board by Obidiah, [Part 1](https://www.youtube.com/watch?v=7yNHVUPjbYY) and [Part 2](https://www.youtube.com/watch?v=F7zs_Q6Eyqw)
+
+## Helpful modules
+
+- [Total RP 3: Intended](https://www.curseforge.com/wow/addons/total-rp-3-intended): A debugger tool to assist creators with visualizing the inner workings of their creations as they are executed.
