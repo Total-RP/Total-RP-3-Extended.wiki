@@ -13,6 +13,10 @@ A workflow doesn't run on its own, it has to be executed. It can either be execu
 
 You can learn more about this in the [[Workflows overview]].
 
+## My workflow is not retrieving the value given in the "Prompt for input" effect
+
+"Prompt for input" is an asynchronous effect, meaning the rest of the workflow after the effect will continue without waiting for player input. If you wish to execute effects in response to the player input, you need to make another workflow containing those effects and put the name of this workflow in the "Workflow callback" field of the input effect.
+
 ## Macro effect restrictions
 
 Due to game engine limitations, the macro effect has the following rules:
