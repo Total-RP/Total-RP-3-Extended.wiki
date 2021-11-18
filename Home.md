@@ -5,6 +5,7 @@
 - [[An overview of workflows elements for creations|Workflows overview]]
 - [[Help about conditions in creations|Conditions]]
 - [[An overview of documents]]
+- [[An overview of cutscenes]]
 
 ## Advanced guides
 
