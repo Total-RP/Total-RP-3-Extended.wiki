@@ -19,12 +19,12 @@ It has 2 arguments :
 
 # TRP3_KILL
 
-This event triggers every time you, or a member of your party (if you're in one), get a kill. It cannot detect kills made by raid members who aren't in your party. Its arguments depend on the type of entity killed, but the first five stay the same : 
+This event triggers every time you, or a member of your party (if you're in one), get a kill. It cannot detect kills made by raid members who aren't in your party. It cannot detect kills during a combat encounter or battleground. Its arguments depend on the type of entity killed, but the first five stay the same : 
 - 1 : Unit Type ("Player", "Creature", "Pet", "Vehicle"...)
 - 2 : The GUID of the player who dealt the killing blow
 - 3 : The name of the player who dealt the killing blow
 - 4 : The GUID of the killed entity
-- 5 : The name of the killed entity
+- 5 : The name of the killed entity if it's a player, or"Unknown" (Unobtainable for non-players since 12.0.0)
 
 ## Non-Player
 
